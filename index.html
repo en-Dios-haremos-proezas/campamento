@@ -152,7 +152,12 @@ button.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)
 .ovl{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px;z-index:9}
 .dlg{background:var(--bg);color:var(--ink);border-radius:18px;padding:20px;max-width:420px;width:100%;display:grid;gap:12px}
 .dlg h2{margin:0;font-size:24px}.dlg p{margin:0}
-.notet{position:fixed;left:16px;right:16px;bottom:16px;max-width:520px;margin:0 auto;background:#15241b;color:#fff;border-radius:12px;padding:12px 16px;z-index:8;font-weight:600}</style>
+.notet{position:fixed;left:16px;right:16px;bottom:16px;max-width:520px;margin:0 auto;background:#15241b;color:#fff;border-radius:12px;padding:12px 16px;z-index:8;font-weight:600}
+.clist{margin-top:6px;max-width:520px}
+.crow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-top:1px solid rgba(255,255,255,.15)}
+.crow b{display:block;color:#fff;font-size:17px}
+.ctel{color:#cfe0d5;font-size:16px;text-decoration:none}
+.crow .btn{flex:none}</style>
 </head>
 <body>
 <div id="app"></div>
@@ -187,7 +192,7 @@ const ICN = {cal: 'Calendario', clock: 'Reloj', pin: 'Lugar', car: 'Auto', info:
 const TPL = {
   acuerdo: {t: '', x: ''}, info: {i: 'info', t: '', x: ''}, dia: {dia: 'Nuevo día', items: []},
   item: {h: '', q: '', a: ''}, taller: {g: '', a: ''}, paso: {t: '', x: ''}, str: '',
-  rol: {rol: '', nombres: ''}, faq: {p: '', r: ''}
+  rol: {rol: '', nombres: ''}, faq: {p: '', r: ''}, contacto: {nombre: '', tel: ''}
 };
 const NAV = [['lema', 'El lema'], ['info', 'Cuándo y dónde'], ['programa', 'Programa'], ['costos', 'Inscripción'], ['apadrinar', 'Apadrinar'], ['donaciones', 'Donaciones'], ['llevar', 'Qué llevar'], ['equipo', 'Quiénes organizan'], ['preguntas', 'Preguntas'], ['contacto', 'Contacto']];
 const OPC = {una: 'Una cuota completa', media: 'Media cuota', otro: 'Otro monto'};
@@ -213,6 +218,7 @@ function normalize(s) {
   s.programa.forEach(d => { if (!Array.isArray(d.items)) d.items = []; });
   s.metas.forEach(m => { if (!m.id) m.id = uid(); delete m.donaciones; });
   s.costo = s.costo || {}; s.apadrinar = s.apadrinar || {}; s.contacto = s.contacto || {}; s.pago = s.pago || {};
+  if (!Array.isArray(s.contactos)) s.contactos = s.general.whatsapp ? [{nombre: '', tel: s.general.whatsapp}] : [];
   return s;
 }
 
@@ -230,8 +236,17 @@ const app = document.getElementById('app');
 function getP(p) { return p.split('.').reduce((o, k) => (o == null ? o : o[k]), st); }
 function setP(p, v) { const ks = p.split('.'); const last = ks.pop(); const o = ks.reduce((a, k) => a[k], st); o[last] = v; }
 function find(id) { return st.metas.find(m => m.id === id); }
-function waNum() { return String(st.general.whatsapp || '').replace(/\D/g, ''); }
-function waLink(txt) { const n = waNum(); return n ? 'https://wa.me/' + n + '?text=' + encodeURIComponent(txt) : ''; }
+function normTel(t) {
+  let d = String(t || '').replace(/\D/g, '');
+  if (d.startsWith('00')) d = d.slice(2);
+  else if (d.startsWith('0')) d = d.slice(1);
+  if (d.length === 10) d = '549' + d;
+  else if (d.length === 12 && d.startsWith('54') && d[2] !== '9') d = '549' + d.slice(2);
+  return d.length >= 8 ? d : '';
+}
+function tels() { return st.contactos.map(c => ({nombre: String(c.nombre || '').trim(), tel: String(c.tel || '').trim(), n: normTel(c.tel)})).filter(c => c.n); }
+function waNum() { const t = tels(); return t.length ? t[0].n : ''; }
+function waLink(txt, n) { n = n || waNum(); return n ? 'https://wa.me/' + n + '?text=' + encodeURIComponent(txt) : ''; }
 function waBtn(txt, label, cls) { const l = waLink(txt); return l ? '<a class="btn ' + (cls || 'pri') + '" href="' + esc(l) + '" target="_blank" rel="noopener">' + ic('chat', 18) + esc(label) + '</a>' : ''; }
 function isEd() { return role === 'editor' || role === 'admin'; }
 
@@ -375,7 +390,8 @@ function vFaq() { return st.faq.map(f => '<details class="faq"><summary>' + esc(
 function vContacto() {
   const g = st.general;
   return '<section id="contacto" class="contact"><div class="wrap"><h2>¿Dudas? Escribinos</h2><p>' + esc(st.contacto.texto) + '</p>' +
-    waBtn('¡Hola! Quiero consultar por el campamento.', 'Escribir por WhatsApp') +
+    (tels().length ? '<div class="clist">' + tels().map(c => '<div class="crow"><div><b>' + esc(c.nombre || 'WhatsApp') + '</b><a class="ctel" href="tel:+' + esc(c.n) + '">' + esc(c.tel) + '</a></div>' +
+      '<a class="btn pri" href="' + esc(waLink('¡Hola! Quiero consultar por el campamento.', c.n)) + '" target="_blank" rel="noopener" aria-label="' + esc('Escribir por WhatsApp a ' + (c.nombre || c.tel)) + '">' + ic('chat', 18) + 'WhatsApp</a></div>').join('') + '</div>' : '') +
     '<p class="flema">' + esc(g.lema) + (g.cita ? ' · ' + esc(g.cita) : '') + '</p>' +
     (st.actualizado ? '<p class="upd">Actualizado el ' + esc(dmy(st.actualizado)) + '</p>' : '') +
     (auth ? (user ? '<p class="acc">' + esc(user.email) + ' · <button class="lnk" data-act="logout">Salir</button></p>'
@@ -397,7 +413,7 @@ function sel(p, label) {
 function ePortada() {
   return box(inp('general.iglesia', 'Iglesia') + inp('general.titulo', 'Título chico (arriba del lema)') + inp('general.lema', 'Lema') + inp('general.cita', 'Cita bíblica') +
     inp('general.fechas', 'Fechas (se ven en la portada)') + inp('general.lugar', 'Lugar (se ve en la portada)') +
-    inp('general.whatsapp', 'WhatsApp de contacto: 549 + área sin 0 + número sin 15 (ej. 5491158064536)', {ph: 'Vacío = sin botones de WhatsApp'}));
+    '<p class="sub" style="margin:0">Los números de WhatsApp se cargan abajo de todo, en “Contacto”.</p>');
 }
 function eEditores() {
   if (role !== 'admin') return '';
@@ -447,7 +463,12 @@ function strList(k, label, addLabel) { return box('<b>' + esc(label) + '</b>' + 
 function eLlevar() { return strList('llevar', 'Qué llevar', 'Agregar elemento') + strList('tener', 'Para tener en cuenta', 'Agregar aviso'); }
 function eEquipo() { return box(st.equipo.map((e, i) => eitem('equipo.' + i, inp('equipo.' + i + '.rol', 'Rol') + inp('equipo.' + i + '.nombres', 'Nombres'), 'c2')).join('') + addb('equipo', 'rol', 'Agregar rol')); }
 function eFaq() { return box(st.faq.map((f, i) => eitem('faq.' + i, inp('faq.' + i + '.p', 'Pregunta') + area('faq.' + i + '.r', 'Respuesta'))).join('') + addb('faq', 'faq', 'Agregar pregunta')); }
-function eContacto() { return box(area('contacto.texto', 'Texto de contacto') + inp('general.whatsapp', 'WhatsApp de contacto: 549 + área sin 0 + número sin 15')); }
+function eContacto() {
+  return box(area('contacto.texto', 'Texto de contacto')) +
+    box('<b>WhatsApp de contacto</b><p class="sub" style="margin:0">Podés poner el celular como lo escribís siempre, por ejemplo 11 6968-0795, sin el 15. El primero es el que se usa en los botones de donar y apadrinar.</p>' +
+      st.contactos.map((c, i) => eitem('contactos.' + i, inp('contactos.' + i + '.nombre', 'Nombre (ej. Guido)') + inp('contactos.' + i + '.tel', 'WhatsApp'), 'c2')).join('') +
+      addb('contactos', 'contacto', 'Agregar número'));
+}
 
 /* ---------- ingreso ---------- */
 function vLogin() {
