@@ -284,7 +284,7 @@ function vPago(title) {
     (g.titular ? '<p class="sub" style="margin:6px 0 0">A nombre de ' + esc(g.titular) + '</p>' : '') +
     (g.nota ? '<p class="sub" style="margin:4px 0 0">' + esc(g.nota) + '</p>' : '') + '</div>';
 }
-function donMsg(m) { return '¡Hola! Quiero donar ' + fmt(num(pq)) + unit(m) + ' de ' + String(m.nombre).toLowerCase() + ' para el campamento.' + (pn.trim() ? ' Soy ' + pn.trim() + '.' : ''); }
+function donMsg(m) { return '¡Bendiciones! Quiero donar ' + fmt(num(pq)) + unit(m) + ' de ' + String(m.nombre).toLowerCase() + ' para el campamento.' + (pn.trim() ? ' Soy ' + pn.trim() + '.' : ''); }
 function vPick(m, i) {
   return '<div class="pick"><p class="ptit">¿Cuánto vas a donar?</p>' +
     '<div class="step"><button data-act="qm" aria-label="Menos">−</button><input id="pq" inputmode="decimal" value="' + esc(fmt(num(pq))) + '" aria-label="Cantidad"><span>' + esc(m.unidad || '') + '</span><button data-act="qp" aria-label="Más">+</button></div>' +
@@ -299,7 +299,7 @@ function vPick(m, i) {
 function padMsg() {
   const c = st.costo.precio || '';
   const what = padOpt === 'una' ? 'pagar una cuota completa' + (c ? ' (' + c + ')' : '') : padOpt === 'media' ? 'pagar media cuota' : 'colaborar con ' + (padM.trim() || 'un monto');
-  return '¡Hola! Quiero apadrinar a alguien para el campamento: puedo ' + what + '.' + (padN.trim() ? ' Soy ' + padN.trim() + '.' : '');
+  return '¡Bendiciones! Quiero apadrinar a alguien para el campamento: puedo ' + what + '.' + (padN.trim() ? ' Soy ' + padN.trim() + '.' : '') + (padC.trim() ? ' Mi teléfono: ' + padC.trim() + '.' : '');
 }
 function vPadPick() {
   const opt = (k, t) => '<label class="opt"><input type="radio" name="padopt" value="' + k + '"' + (padOpt === k ? ' checked' : '') + '><span>' + esc(t) + '</span></label>';
@@ -309,10 +309,11 @@ function vPadPick() {
     '<input id="pnn" maxlength="60" placeholder="Tu nombre" aria-label="Tu nombre" value="' + esc(padN) + '">' +
     (db ? '<input id="pc" maxlength="60" inputmode="tel" placeholder="Tu teléfono (opcional)" aria-label="Tu teléfono" value="' + esc(padC) + '">' : '') +
     (sendErr ? '<p class="err">' + esc(sendErr) + '</p>' : '') +
-    '<div class="pbtn"><button data-act="padclose">Cancelar</button>' +
-    (db ? '<button class="pri" data-act="padsend"' + (sending ? ' disabled' : '') + '>' + (sending ? 'Enviando…' : 'Enviar') + '</button>'
-        : '<a class="btn pri" id="pwa" href="' + esc(waLink(padMsg())) + '" target="_blank" rel="noopener">' + ic('chat', 18) + 'Avisar por WhatsApp</a>') +
-    '</div><p class="sub" style="margin:0">Solo lo ven quienes organizan: nadie sabe quién apadrina a quién.</p></div>';
+    (tels().length ? '<p class="sub" style="margin:0">Elegí a quién avisarle. Se abre WhatsApp con tu mensaje listo' + (db ? ' y además queda anotado para los organizadores.' : '.') + '</p>' +
+      '<div class="pbtn">' + tels().map(c => '<a class="btn pri" data-act="padwa" data-n="' + esc(c.n) + '" href="' + esc(waLink(padMsg(), c.n)) + '" target="_blank" rel="noopener">' + ic('chat', 18) + esc('Enviar a ' + (c.nombre || 'WhatsApp')) + '</a>').join('') + '</div>' +
+      '<div class="pbtn"><button data-act="padclose">Cancelar</button></div>'
+    : '<div class="pbtn"><button data-act="padclose">Cancelar</button>' + (db ? '<button class="pri" data-act="padsend"' + (sending ? ' disabled' : '') + '>' + (sending ? 'Enviando…' : 'Enviar') + '</button>' : '') + '</div>') +
+    '<p class="sub" style="margin:0">Solo lo ven quienes organizan: nadie sabe quién apadrina a quién.</p></div>';
 }
 
 /* ---------- vistas ---------- */
@@ -379,7 +380,7 @@ function vDon() {
       return '<article class="meta' + (i.llego ? ' done' : '') + '"><div class="row"><h3>' + esc(m.nombre) + '</h3><span class="left">' + esc(leftText(m, i)) + '</span></div>' +
         bars(i) + '<div class="row"><span class="sub">' + esc(progText(m, i)) + '</span>' +
         (canPick && pick !== m.id ? '<button data-act="pick" data-id="' + esc(m.id) + '">Quiero donar</button>' : '') + '</div>' +
-        (thanks === m.id ? '<p class="ok">¡Gracias! Quedó anotado. Cuando llegue, lo confirmamos en la lista.' + (waNum() ? ' ' + waBtn(donMsg(m), 'Avisar también por WhatsApp', 'small') : '') + '</p>' : '') +
+        (thanks === m.id ? '<p class="ok">¡Gracias! Quedó anotado. Cuando llegue, lo confirmamos en la lista.' + (tels().length ? '<span class="pbtn" style="margin-top:8px">' + tels().map(c => '<a class="btn small" href="' + esc(waLink(donMsg(m), c.n)) + '" target="_blank" rel="noopener">' + ic('chat', 18) + esc('Avisar a ' + (c.nombre || 'WhatsApp')) + '</a>').join('') + '</span>' : '') + '</p>' : '') +
         (canPick && pick === m.id ? vPick(m, i) : '') +
         (ds.length ? '<details class="quien"><summary>Quién donó (' + ds.length + ')</summary><ul>' + ds.map(d => '<li>' + esc(fmt(num(d.cantidad)) + unit(m)) + ' · ' + esc(d.nombre || 'Anónimo') + (d.estado === 'recibido' ? ' · llegó' : ' · anotado') + '</li>').join('') + '</ul></details>' : '') +
         '</article>';
@@ -395,7 +396,7 @@ function vContacto() {
   const g = st.general;
   return '<section id="contacto" class="contact"><div class="wrap"><h2>¿Dudas? Escribinos</h2><p>' + esc(st.contacto.texto) + '</p>' +
     (tels().length ? '<div class="clist">' + tels().map(c => '<div class="crow"><div><b>' + esc(c.nombre || 'WhatsApp') + '</b><a class="ctel" href="tel:+' + esc(c.n) + '">' + esc(c.tel) + '</a></div>' +
-      '<a class="btn pri" href="' + esc(waLink('¡Hola! Quiero consultar por el campamento.', c.n)) + '" target="_blank" rel="noopener" aria-label="' + esc('Escribir por WhatsApp a ' + (c.nombre || c.tel)) + '">' + ic('chat', 18) + 'WhatsApp</a></div>').join('') + '</div>' : '') +
+      '<a class="btn pri" href="' + esc(waLink('¡Bendiciones! Quiero consultar por el campamento.', c.n)) + '" target="_blank" rel="noopener" aria-label="' + esc('Escribir por WhatsApp a ' + (c.nombre || c.tel)) + '">' + ic('chat', 18) + 'WhatsApp</a></div>').join('') + '</div>' : '') +
     '<p class="flema">' + esc(g.lema) + (g.cita ? ' · ' + esc(g.cita) : '') + '</p>' +
     (st.actualizado ? '<p class="upd">Actualizado el ' + esc(dmy(st.actualizado)) + '</p>' : '') +
     (auth ? (user ? '<p class="acc">' + esc(user.email) + ' · <button class="lnk" data-act="logout">Salir</button></p>'
@@ -620,7 +621,7 @@ app.addEventListener('input', e => {
   }
   if (t.id === 'pm' || t.id === 'pnn' || t.id === 'pc') {
     if (t.id === 'pm') padM = t.value; else if (t.id === 'pnn') padN = t.value; else padC = t.value;
-    const a = document.getElementById('pwa'); if (a) a.href = waLink(padMsg());
+    document.querySelectorAll('[data-act=padwa]').forEach(a => { a.href = waLink(padMsg(), a.dataset.n); });
     return;
   }
   if (t.id === 'lmail') { loginEmail = t.value.trim(); return; }
@@ -666,6 +667,16 @@ app.addEventListener('click', async e => {
   }
   if (act === 'padopen') { padOpen = true; sendErr = ''; render(); return; }
   if (act === 'padclose') { padOpen = false; sendErr = ''; render(); return; }
+  if (act === 'padwa') {
+    const bad = !padN.trim() ? 'Poné tu nombre así sabemos a quién contactar.' : (padOpt === 'otro' && !padM.trim() ? 'Poné el monto que querés aportar.' : '');
+    if (bad) { e.preventDefault(); sendErr = bad; render(); return; }
+    sendErr = '';
+    if (db) {
+      db.collection('apadrinamientos').add({opcion: padOpt, monto: padOpt === 'otro' ? padM.trim().slice(0, 40) : (padOpt === 'una' ? String(st.costo.precio || '').slice(0, 40) : ''), nombre: padN.trim().slice(0, 60), contacto: padC.trim().slice(0, 60), fecha: FV.serverTimestamp()})
+        .then(() => { padDone = true; padOpen = false; soon(); }, err => { sendErr = fbErr(err); soon(); });
+    } else { padDone = true; padOpen = false; setTimeout(soon, 500); }
+    return;
+  }
   if (act === 'padsend') {
     if (sending) return;
     if (!padN.trim()) { sendErr = 'Poné tu nombre así sabemos a quién contactar.'; render(); return; }
