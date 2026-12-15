@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campamento familiar · Si dos se pusieran de acuerdo</title>
+<meta name="description" content="Toda la info del campamento: fechas, lugar, programa, inscripción, donaciones y qué llevar.">
+<meta property="og:title" content="Campamento familiar · Si dos se pusieran de acuerdo">
+<meta property="og:description" content="Toda la info del campamento: fechas, lugar, programa, inscripción, donaciones y qué llevar.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://en-dios-haremos-proezas.github.io/campamento/">
+<meta property="og:image" content="https://en-dios-haremos-proezas.github.io/campamento/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#1d4030">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700&display=swap">
+<style>:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1611);--alt:light-dark(#eef3ef,#122019);--soft:light-dark(#fff3ea,#2a1c12);--card:light-dark(#ffffff,#16241c);--ink:light-dark(#15241b,#e8efe9);--mut:light-dark(#55665b,#a3b5a9);--line:light-dark(#e1e5df,#29392f);--pine:light-dark(#1d4030,#163322);--h2:light-dark(#1d4030,#9fd9b4);--acc:light-dark(#c2500d,#ff8a45);--onacc:light-dark(#ffffff,#1d0e04);--acct:light-dark(#b0470b,#ffa06a);--ok:light-dark(#2e7a4b,#62c78c);--track:light-dark(#efece5,#223129)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,Nunito,sans-serif;font-weight:600;line-height:1.1}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.wrap{max-width:860px;margin:0 auto;padding:0 16px}
+.hero{background:var(--pine);color:#fff;padding:20px 0 34px}
+.igl{margin:0 0 14px;font-weight:700;font-size:14px;color:#cfe0d5}
+.hgrid{display:grid;gap:18px;align-items:center}
+.hgrid>svg{order:-1;width:100%;max-width:440px;height:auto;justify-self:center}
+@media(min-width:760px){.hgrid{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}.hgrid>svg{order:0}}
+.kick{margin:0 0 6px;font-weight:700;color:#ffb27a}
+h1{font-size:clamp(36px,8vw,54px);margin:0;line-height:1.05}
+.cita{margin:8px 0 0;color:#cfe0d5}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.13);border-radius:99px;padding:8px 12px;font-weight:600;font-size:14px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.btn,button{font:700 15px/1.2 Nunito,sans-serif;border-radius:99px;padding:12px 18px;min-height:48px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.btn.pri,button.pri{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+button:disabled{opacity:.6;cursor:default}
+.nav{background:var(--bg);border-bottom:1px solid var(--line)}
+.scroll{display:flex;gap:8px;overflow-x:auto;padding-top:12px;padding-bottom:12px;scrollbar-width:none}
+.nav button{flex:none;background:var(--alt);border:0;min-height:44px;padding:10px 14px;font-size:14px}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:4}}
+.sec{padding:36px 0}.sec.alt{background:var(--alt)}.sec.soft{background:var(--soft)}
+h2{font-size:28px;margin:0 0 16px;color:var(--h2)}
+h3{font-size:20px;margin:26px 0 10px}
+.verse{margin:0;background:var(--pine);color:#fff;border-radius:18px;padding:22px}
+.verse p{margin:0;font:500 20px/1.4 Fredoka,Nunito,sans-serif}
+.verse cite{display:block;margin-top:10px;font-style:normal;color:#cfe0d5;font-size:14px}
+.lead{font-size:17px;margin:16px 0 0;max-width:65ch}
+.acu{display:grid;gap:12px;margin-top:20px}
+@media(min-width:700px){.acu{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.acu-i{display:flex;gap:12px;align-items:center}
+.bub{flex:none;width:44px;height:44px;border-radius:99px;background:var(--soft);color:var(--acct);display:flex;align-items:center;justify-content:center}
+.acu-i p,.card p{margin:2px 0 0;color:var(--mut);font-size:15px}
+.cards{display:grid;gap:10px}
+@media(min-width:640px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.row-ic{display:flex;gap:12px}.row-ic .ic{flex:none;margin-top:2px;color:var(--h2)}
+.maps{margin-top:14px}
+.note{color:var(--mut);margin:-8px 0 14px;font-size:15px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tabs button{padding:10px 18px;min-height:44px}
+.tabs [aria-selected=true]{background:var(--pine);color:#fff;border-color:var(--pine)}
+.tl{list-style:none;padding:0;border-left:2px solid var(--line);margin:0 0 0 6px}
+.tl li{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;padding:9px 0 9px 16px;position:relative}
+.tl li::before{content:'';position:absolute;left:-6px;top:16px;width:10px;height:10px;border-radius:99px;background:var(--acc)}
+.tl .h{font-weight:700;color:var(--acct);font-size:15px}
+.tl p{margin:0;color:var(--mut);font-size:14px}
+.price{background:var(--card);border-radius:16px;padding:18px;border:1px solid var(--line)}
+.lbl{margin:0;font-weight:700;color:var(--mut);font-size:14px}
+.big{font:600 42px/1 Fredoka,Nunito,sans-serif;margin:6px 0}
+.price p{margin:0}.inc{margin-top:12px!important;padding-top:12px;border-top:1px solid var(--line)}
+.steps{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:14px}
+.steps li{display:flex;gap:12px}
+.n{flex:none;width:32px;height:32px;border-radius:99px;background:var(--acc);color:var(--onacc);font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps p{margin:0;color:var(--mut);font-size:15px}
+.banner{margin:18px 0 0;background:var(--card);border-radius:12px;padding:12px 14px;font-weight:700;color:var(--acct)}
+.frase{font:500 20px/1.35 Fredoka,Nunito,sans-serif;color:var(--acct);margin:14px 0 18px}
+.tot{background:var(--pine);color:#fff;border-radius:16px;padding:16px;margin:4px 0 12px}
+.tot b{font:600 38px/1 Fredoka,Nunito,sans-serif;margin-right:10px}
+.bar{height:10px;border-radius:99px;background:var(--track);overflow:hidden;margin:8px 0;display:flex}
+.bar i{display:block;flex:none;height:100%;background:var(--acc)}
+.bar i.an{background:light-dark(#f2b48a,#8a4a22)}
+.tot .bar{background:rgba(255,255,255,.18);height:12px;margin-bottom:0}.tot .bar i{background:#ffb27a}.tot .bar i.an{background:rgba(255,178,122,.45)}
+.metas{display:grid;gap:10px}
+.meta{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.meta h3{margin:0;font-size:20px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.left{font-weight:700;color:var(--acct)}
+.done .bar i{background:var(--ok)}.done .left{color:var(--ok)}
+.sub{color:var(--mut);font-size:14px}
+.meta .btn{min-height:44px;padding:8px 14px;font-size:14px}
+details.quien{margin-top:6px;font-size:14px}details.quien summary{cursor:pointer;color:var(--mut)}
+.checks,.notes{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+@media(min-width:560px){.checks{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.checks li,.notes li{display:flex;gap:10px;align-items:flex-start}
+.checks .ic{color:var(--ok);flex:none;margin-top:3px}.notes .ic{color:var(--h2);flex:none;margin-top:3px}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 16px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700;padding:13px 0}
+.faq p{margin:0 0 14px;color:var(--mut)}
+.contact{background:var(--pine);color:#fff;padding:36px 0 56px}
+.contact h2{color:#fff}.contact p{color:#cfe0d5}
+.flema{font:500 18px Fredoka,Nunito,sans-serif;color:#ffb27a!important;margin:28px 0 4px}
+.upd{font-size:14px;margin:0}
+.ebar{background:var(--soft);padding:12px 0;font-weight:700;color:var(--acct)}
+.ebox{background:var(--card);border:1.5px dashed var(--acc);border-radius:16px;padding:14px;display:grid;gap:12px}
+.ebox+.ebox{margin-top:12px}
+label{display:grid;gap:4px;font-size:14px;color:var(--mut);font-weight:600}
+input,textarea,select{font:16px Nunito,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%;min-height:44px}
+textarea{min-height:84px;resize:vertical}
+.eitem{display:flex;gap:8px;align-items:flex-start;border-top:1px solid var(--line);padding-top:12px}
+.eflds{flex:1;display:grid;gap:8px}
+@media(min-width:640px){.eflds.c3{grid-template-columns:110px minmax(0,1fr) minmax(0,1fr)}.eflds.c2{grid-template-columns:minmax(0,1fr) minmax(0,1.6fr)}}
+.ctr{display:flex;flex-direction:column;gap:4px}
+.ctr button{width:44px;height:44px;min-height:44px;padding:0;border-radius:10px}
+.addb{justify-self:start}
+.don{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:8px}
+@media(max-width:520px){.don{grid-template-columns:1fr 1fr}.don button{grid-column:1/-1}}
+.dlist{list-style:none;margin:0;padding:0}
+.dlist li{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:4px 0;border-top:1px solid var(--line);font-size:15px}
+.dlist button{min-height:40px;padding:6px 12px;font-size:14px}
+.save{position:fixed;left:0;right:0;bottom:0;background:var(--pine);color:#fff;padding:12px 0;display:none;z-index:6}
+.save.on{display:block}
+.save .wrap{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.save button{background:transparent;color:#fff;border-color:rgba(255,255,255,.45)}.save button.pri{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.fab{position:fixed;right:16px;bottom:16px;z-index:7;background:var(--acc);border-color:var(--acc);color:var(--onacc);box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.save.on+.fab{display:none}
+.pick{margin-top:12px;border-top:1px solid var(--line);padding-top:12px;display:grid;gap:10px}
+.ptit{margin:0;font-weight:700}
+.step{display:flex;align-items:center;gap:8px}
+.step input{width:110px;text-align:center;font-weight:700;font-size:18px}
+.step button{width:48px;height:48px;padding:0;font-size:22px}
+.pbtn{display:flex;gap:8px;flex-wrap:wrap}
+.opt{display:flex;align-items:center;gap:10px;font-size:16px;color:var(--ink);font-weight:600;min-height:44px}
+.opt input{width:22px;height:22px;min-height:0;accent-color:var(--acc)}
+.pago{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:16px}
+.prow{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:6px 0;border-top:1px solid var(--line)}
+.prow .lbl{display:block}.pv{font-size:17px;overflow-wrap:anywhere}
+.prow button{min-height:44px;padding:8px 14px;font-size:14px;flex:none}
+button.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.leg{margin:8px 0 0;font-size:13px;color:#cfe0d5;display:flex;align-items:center;gap:6px}
+.leg span{display:inline-block;width:12px;height:8px;border-radius:4px}.leg .k1{background:#ffb27a}.leg .k2{background:rgba(255,178,122,.45);margin-left:8px}
+.ok{background:light-dark(#e7f4ec,#173324);color:light-dark(#1f5c37,#9fe0b8);border-radius:12px;padding:12px 14px;margin:12px 0 0;font-weight:600}
+.ok .btn{margin-top:8px}
+.err{color:light-dark(#b42318,#ff9b8f);font-weight:600;margin:0}
+.btn.small{min-height:40px;padding:8px 12px;font-size:14px;background:var(--card)}
+.lnk{background:none;border:0;padding:0;min-height:0;color:inherit;text-decoration:underline;font-weight:700}
+.acc{margin:18px 0 0;font-size:14px}
+.dbt{display:flex;gap:6px;flex:none}
+.ovl{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;padding:16px;z-index:9}
+.dlg{background:var(--bg);color:var(--ink);border-radius:18px;padding:20px;max-width:420px;width:100%;display:grid;gap:12px}
+.dlg h2{margin:0;font-size:24px}.dlg p{margin:0}
+.notet{position:fixed;left:16px;right:16px;bottom:16px;max-width:520px;margin:0 auto;background:#15241b;color:#fff;border-radius:12px;padding:12px 16px;z-index:8;font-weight:600}</style>
+</head>
+<body>
+<div id="app"></div>
+<script id="estado" type="application/json">{"general":{"iglesia":"Iglesia Cristiana En Dios Haremos Proezas","titulo":"Campamento familiar","lema":"Si dos se pusieran de acuerdo","cita":"Mateo 18:19","versiculo":"Otra vez os digo, que si dos de vosotros se pusieren de acuerdo en la tierra acerca de cualquiera cosa que pidieren, les será hecho por mi Padre que está en los cielos.","version":"Reina-Valera 1960","proposito":"El propósito del campamento es tener un tiempo de fraternidad, compañerismo y edificación espiritual en las familias de nuestra misión, haciendo énfasis en el rol espiritual de cada uno de nosotros como miembros de la familia de Dios y de nuestra familia terrenal.","fechas":"Fechas a confirmar","lugar":"San Antonio de Areco (a confirmar)","mapa":"https://www.google.com/maps/search/?api=1&query=Club+de+Campo+El+Nazareno+San+Antonio+de+Areco","whatsapp":"","donMsg":"Estas son las cosas que necesitamos para el campamento. La lista se actualiza a medida que llegan las donaciones."},"acuerdos":[{"t":"En el matrimonio","x":"Tiempo para orar y soñar juntos."},{"t":"Entre padres e hijos","x":"El altar familiar cada mañana."},{"t":"Entre familias","x":"Conocernos y acompañarnos como iglesia."}],"info":[{"i":"cal","t":"Fechas","x":"A confirmar."},{"i":"clock","t":"Ingreso y regreso","x":"Ingreso el viernes a las 18 hs. Regreso el domingo a las 18 hs."},{"i":"pin","t":"Lugar","x":"Club de Campo El Nazareno, San Antonio de Areco (a confirmar)."},{"i":"car","t":"Cómo llegar","x":"Si tenés lugar en tu auto o necesitás que te lleven, avisá en tu iglesia."}],"progNota":"Horarios tentativos, tomados del campamento anterior.","programa":[{"dia":"Viernes","items":[{"h":"18 hs","q":"Ingreso","a":""},{"h":"18 a 20:30","q":"Instalación y distribución","a":""},{"h":"20:30 hs","q":"Cena","a":""},{"h":"21 hs","q":"Reunión de bienvenida","a":"Pr. Pedro y Angélica"},{"h":"22 hs","q":"Descanso","a":"A cargo de los padres"}]},{"dia":"Sábado","items":[{"h":"8 hs","q":"Desayuno","a":""},{"h":"8:30 hs","q":"Devocional: altar familiar","a":""},{"h":"9 hs","q":"Taller de adultos y esparcimiento de niños","a":""},{"h":"10 hs","q":"Talleres de niños, jóvenes y adolescentes","a":""},{"h":"11 hs","q":"Pileta y esparcimiento","a":"A cargo de los padres"},{"h":"12:30 hs","q":"Almuerzo","a":""},{"h":"13 a 15","q":"Juegos interactivos por edades","a":"Con quienes dan los talleres"},{"h":"15 a 17","q":"Pileta, esparcimiento libre y duchas","a":"A cargo de los padres"},{"h":"17:30 hs","q":"Merienda","a":""},{"h":"18 a 19","q":"Taller de adultos y esparcimiento de niños","a":""},{"h":"19 a 20","q":"Talleres de niños, jóvenes y adolescentes","a":""},{"h":"20:30 hs","q":"Cena","a":""},{"h":"21 hs","q":"Reunión y fogón","a":"Predicador a confirmar"},{"h":"23 hs","q":"Descanso","a":"A cargo de los padres"}]},{"dia":"Domingo","items":[{"h":"8 hs","q":"Desayuno","a":""},{"h":"8:30 hs","q":"Devocional: altar familiar","a":""},{"h":"9 hs","q":"Talleres de adultos, jóvenes y adolescentes y esparcimiento de niños","a":""},{"h":"10 hs","q":"Taller de niños y juegos interactivos por edades","a":""},{"h":"11 hs","q":"Pileta y esparcimiento","a":"A cargo de los padres"},{"h":"12:30 hs","q":"Almuerzo","a":""},{"h":"13 a 15","q":"Pileta y esparcimiento","a":"A cargo de los padres"},{"h":"15 a 16","q":"Orden y guardado, preparación para el regreso","a":""},{"h":"17 hs","q":"Reunión de despedida","a":"Pr. Pedro y Angélica"}]}],"talleres":[{"g":"Adultos","a":"Pr. Jonatan y Macarena, Gonzalo y Emilse"},{"g":"Jóvenes","a":"Pr. Andrés y Daiana, Rodrigo e Inés"},{"g":"Adolescentes","a":"Hna. Angélica Castillo y colaboradores"},{"g":"Niños","a":"Hna. Marcela Palacios y colaboradores"}],"costo":{"precio":"$35.000","detalle":"Por persona, niños desde los 5 años. Valor del campamento anterior, a confirmar.","incluye":"Incluye el lugar ($25.000) y las comidas ($10.000).","nota":"Cada iglesia junta el dinero de las personas que lleva, para tenerlo completo el día del ingreso y pagar el alquiler del lugar. Si algún hermano no puede pagar todo, se conversa en la iglesia local.","limite":"Fecha límite de inscripción: a confirmar"},"pasos":[{"t":"Anotate en tu iglesia","x":"Pasale al encargado tu nombre y apellido, DNI, edad y teléfono, y los de tu familia."},{"t":"Pagá en tu iglesia","x":"Cada iglesia junta el dinero de su gente antes del campamento."},{"t":"Menores sin sus padres","x":"Van a cargo de un pariente y necesitan la autorización firmada por el padre, la madre o el tutor."}],"apadrinar":{"texto":"Hay hermanos que quieren venir y no pueden pagar la cuota completa. Si podés, pagá la cuota de otra persona, o una parte. Hablalo con el encargado de tu iglesia: se coordina en privado.","frase":"Ponernos de acuerdo también es esto: que nadie se quede afuera."},"metas":[{"id":"arroz","nombre":"Arroz","meta":20,"unidad":"kg"},{"id":"leche","nombre":"Leche","meta":10,"unidad":"l"}],"llevar":["Ropa cómoda y discreta","Ropa para la reunión","Malla y ojotas para la pileta","Sábanas y frazadas","Toallas","Linterna","Elementos de higiene personal y peine","Biblia"],"tener":["El campamento es para todos los hermanos de la iglesia.","Cada familia se hace cargo de los menores que lleva.","Los horarios de descanso y la pileta están a cargo de los padres."],"equipo":[{"rol":"Encargada general","nombres":"Pastora Angélica Velazquez"},{"rol":"Administración","nombres":"Lorena Aguilar y Adriana Lanche"},{"rol":"Pastores colaboradores","nombres":"Daiana y Andrés Aguilar, Macarena y Jonatan Cardozo, Emilse y Gonzalo Di Silvestro, Inés y Rodrigo Esquivel"},{"rol":"Música","nombres":"Stacy Perez"},{"rol":"Cocina","nombres":"Olga Jumilla, con Keni y Freddy"}],"faq":[{"p":"¿Quiénes pueden ir?","r":"Todos los hermanos de la iglesia con sus familias."},{"p":"¿Los chicos pagan?","r":"Sí, pagan la cuota desde los 5 años."},{"p":"¿Y si no puedo pagar todo?","r":"Conversalo en tu iglesia local. Para eso también están el apadrinamiento y las donaciones."},{"p":"¿Un menor puede ir sin sus padres?","r":"Sí, a cargo de un pariente que lo lleve y lo retire, y con la autorización firmada por el padre, la madre o el tutor."}],"contacto":{"texto":"Consultá con el encargado de tu iglesia o escribinos."},"pago":{"alias":"","cbu":"","titular":"","nota":"Después de transferir, mandá el comprobante por WhatsApp."},"actualizado":"2026-12-15"}</script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+<script>{
+const CONFIG = {"apiKey":"AIzaSyAtioCdDgiUISSSNRYgXtOEaPdlKAyxLQk","authDomain":"campamento-proezas.firebaseapp.com","projectId":"campamento-proezas","storageBucket":"campamento-proezas.firebasestorage.app","messagingSenderId":"572361567724","appId":"1:572361567724:web:e4a46968a43573e82be4c9"};
+const ADMIN = 'guidopp3@gmail.com';
+const SVG = "<svg viewBox=\"0 0 390 190\" role=\"img\" aria-label=\"Dos carpas con un fogón en el medio, bajo un cielo con estrellas\"><circle cx=\"40\" cy=\"30\" r=\"1.6\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"95\" cy=\"55\" r=\"1.2\" fill=\"#fff\" opacity=\".6\"/><circle cx=\"150\" cy=\"22\" r=\"1.6\" fill=\"#fff\" opacity=\".8\"/><circle cx=\"215\" cy=\"48\" r=\"1.2\" fill=\"#fff\" opacity=\".6\"/><circle cx=\"260\" cy=\"18\" r=\"1.5\" fill=\"#fff\" opacity=\".7\"/><circle cx=\"370\" cy=\"70\" r=\"1.3\" fill=\"#fff\" opacity=\".6\"/><circle cx=\"325\" cy=\"40\" r=\"15\" fill=\"#fff1c9\"/><path d=\"M0 150L70 86L128 134L198 72L278 140L338 96L390 128V190H0Z\" fill=\"#2a5641\"/><path d=\"M0 162Q195 140 390 162V190H0Z\" fill=\"#153020\"/><circle cx=\"195\" cy=\"148\" r=\"38\" fill=\"#ffb27a\" opacity=\".16\"/><path d=\"M58 166L110 92L162 166Z\" fill=\"#e07a3a\"/><path d=\"M100 166L110 128L120 166Z\" fill=\"#8a3a10\"/><path d=\"M228 166L280 92L332 166Z\" fill=\"#f4efe6\"/><path d=\"M270 166L280 128L290 166Z\" fill=\"#c9bfae\"/><path d=\"M180 167L210 158M180 158L210 167\" stroke=\"#8a5a34\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M195 160C183 148 189 135 195 124C201 136 208 147 195 160Z\" fill=\"#ffb27a\"/><path d=\"M195 160C190 153 192 146 195 140C198 146 201 152 195 160Z\" fill=\"#fff1c9\"/></svg>";
+const IC = {
+  cal: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/>',
+  clock: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  pin: '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>',
+  car: '<path d="M3 16l2-6h14l2 6v3H3z"/><circle cx="7.5" cy="16" r="1.5"/><circle cx="16.5" cy="16" r="1.5"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/>',
+  check: '<path d="M5 12l4 4 10-10"/>',
+  chat: '<path d="M4 20l1.5-4A8 8 0 1 1 9 19.5z"/>',
+  rings: '<circle cx="9" cy="13" r="5"/><circle cx="15" cy="13" r="5"/>',
+  kids: '<circle cx="8" cy="6" r="2.5"/><circle cx="16.5" cy="9.5" r="2"/><path d="M4 20v-5a4 4 0 0 1 8 0v5M13.5 20v-3.5a3 3 0 0 1 6 0V20"/>',
+  users: '<circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c2.8 0 5 2.2 5 5"/>',
+  up: '<path d="M6 15l6-6 6 6"/>',
+  down: '<path d="M6 9l6 6 6-6"/>',
+  x: '<path d="M6 6l12 12M18 6L6 18"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  pencil: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M14 6l4 4"/>',
+  eye: '<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  mail: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>'
+};
+const ICN = {cal: 'Calendario', clock: 'Reloj', pin: 'Lugar', car: 'Auto', info: 'Información'};
+const TPL = {
+  acuerdo: {t: '', x: ''}, info: {i: 'info', t: '', x: ''}, dia: {dia: 'Nuevo día', items: []},
+  item: {h: '', q: '', a: ''}, taller: {g: '', a: ''}, paso: {t: '', x: ''}, str: '',
+  rol: {rol: '', nombres: ''}, faq: {p: '', r: ''}
+};
+const NAV = [['lema', 'El lema'], ['info', 'Cuándo y dónde'], ['programa', 'Programa'], ['costos', 'Inscripción'], ['apadrinar', 'Apadrinar'], ['donaciones', 'Donaciones'], ['llevar', 'Qué llevar'], ['equipo', 'Quiénes organizan'], ['preguntas', 'Preguntas'], ['contacto', 'Contacto']];
+const OPC = {una: 'Una cuota completa', media: 'Media cuota', otro: 'Otro monto'};
+
+function clone(o) { return JSON.parse(JSON.stringify(o)); }
+function esc(s) { return String(s ?? '').replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c])); }
+function num(v) { const n = parseFloat(String(v ?? '').replace(',', '.')); return isFinite(n) ? n : 0; }
+function fmt(n) { return Number(n).toLocaleString('es-AR', {maximumFractionDigits: 2}); }
+function pad2(n) { return String(n).padStart(2, '0'); }
+function today() { const d = new Date(); return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate()); }
+function dmy(s) { const p = String(s || '').split('-'); return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : ''; }
+function fdate(d) { return d instanceof Date ? pad2(d.getDate()) + '/' + pad2(d.getMonth() + 1) : ''; }
+function uid() { return Math.random().toString(36).slice(2, 9); }
+function ic(n, s) { s = s || 20; return '<svg class="ic" width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (IC[n] || IC.info) + '</svg>'; }
+function safeUrl(u) { return /^https:\/\//.test(String(u || '')) ? String(u) : ''; }
+function store(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) {} }
+function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+function normalize(s) {
+  s = s || {};
+  s.general = s.general || {};
+  ['acuerdos', 'info', 'programa', 'talleres', 'pasos', 'metas', 'llevar', 'tener', 'equipo', 'faq'].forEach(k => { if (!Array.isArray(s[k])) s[k] = []; });
+  s.programa.forEach(d => { if (!Array.isArray(d.items)) d.items = []; });
+  s.metas.forEach(m => { if (!m.id) m.id = uid(); delete m.donaciones; });
+  s.costo = s.costo || {}; s.apadrinar = s.apadrinar || {}; s.contacto = s.contacto || {}; s.pago = s.pago || {};
+  return s;
+}
+
+const DEFAULT = normalize(JSON.parse(document.getElementById('estado').textContent));
+let saved = clone(DEFAULT), st = clone(DEFAULT), baseV = 0, seeded = false, loaded = false;
+let dons = [], apads = [], editores = [];
+let user = null, role = 'none', edit = false, dirty = false, busy = false, day = 0, pending = false;
+let pick = null, pq = 0, pn = '', thanks = null, sending = false, sendErr = '';
+let padOpen = false, padOpt = 'una', padM = '', padN = '', padC = '', padDone = false;
+let login = null, loginEmail = load('emailForSignIn') || '', loginMsg = '', toast = '';
+let db = null, auth = null, FV = null, unsubApad = null, unsubEd = null, noteMsg = '', noteT = 0;
+function note(m) { noteMsg = m; render(); clearTimeout(noteT); noteT = setTimeout(() => { noteMsg = ''; soon(); }, 5000); }
+const app = document.getElementById('app');
+
+function getP(p) { return p.split('.').reduce((o, k) => (o == null ? o : o[k]), st); }
+function setP(p, v) { const ks = p.split('.'); const last = ks.pop(); const o = ks.reduce((a, k) => a[k], st); o[last] = v; }
+function find(id) { return st.metas.find(m => m.id === id); }
+function waNum() { return String(st.general.whatsapp || '').replace(/\D/g, ''); }
+function waLink(txt) { const n = waNum(); return n ? 'https://wa.me/' + n + '?text=' + encodeURIComponent(txt) : ''; }
+function waBtn(txt, label, cls) { const l = waLink(txt); return l ? '<a class="btn ' + (cls || 'pri') + '" href="' + esc(l) + '" target="_blank" rel="noopener">' + ic('chat', 18) + esc(label) + '</a>' : ''; }
+function isEd() { return role === 'editor' || role === 'admin'; }
+
+/* ---------- metas ---------- */
+function unit(m) { return m.unidad ? ' ' + m.unidad : ''; }
+function mdons(m) { return dons.filter(d => d.metaId === m.id); }
+function minfo(m) {
+  const ds = mdons(m), t = num(m.meta);
+  const r = ds.filter(d => d.estado === 'recibido').reduce((a, d) => a + num(d.cantidad), 0);
+  const a = ds.filter(d => d.estado !== 'recibido').reduce((x, d) => x + num(d.cantidad), 0);
+  return {r, a, t, pr: t > 0 ? Math.min(1, r / t) : 0, pa: t > 0 ? Math.max(0, Math.min(1, (r + a) / t) - Math.min(1, r / t)) : 0,
+    done: t > 0 && r + a >= t, llego: t > 0 && r >= t, falta: Math.max(0, t - r - a)};
+}
+function leftText(m, i) {
+  if (i.t <= 0) return 'Sin meta';
+  if (i.llego) return '¡Completo!';
+  if (i.done) return '¡Cubierto!';
+  return 'Faltan ' + fmt(i.falta) + unit(m);
+}
+function progText(m, i) {
+  return 'Llegó ' + fmt(i.r) + unit(m) + (i.a ? ' · Anotado ' + fmt(i.a) + unit(m) : '') + ' · Meta ' + fmt(i.t) + unit(m);
+}
+function bars(i) { return '<div class="bar" aria-hidden="true"><i style="width:' + (i.pr * 100).toFixed(1) + '%"></i><i class="an" style="width:' + (i.pa * 100).toFixed(1) + '%"></i></div>'; }
+
+/* ---------- donar / apadrinar ---------- */
+function vPago(title) {
+  const g = st.pago;
+  if (!g.alias && !g.cbu) return '';
+  const line = (lbl, v) => v ? '<div class="prow"><span><span class="lbl">' + esc(lbl) + '</span><b class="pv">' + esc(v) + '</b></span><button data-act="copy" data-v="' + esc(v) + '">Copiar</button></div>' : '';
+  return '<div class="pago"><p class="lbl" style="margin-bottom:6px">' + esc(title || 'Datos para transferir') + '</p>' + line('Alias', g.alias) + line('CBU', g.cbu) +
+    (g.titular ? '<p class="sub" style="margin:6px 0 0">A nombre de ' + esc(g.titular) + '</p>' : '') +
+    (g.nota ? '<p class="sub" style="margin:4px 0 0">' + esc(g.nota) + '</p>' : '') + '</div>';
+}
+function donMsg(m) { return '¡Hola! Quiero donar ' + fmt(num(pq)) + unit(m) + ' de ' + String(m.nombre).toLowerCase() + ' para el campamento.' + (pn.trim() ? ' Soy ' + pn.trim() + '.' : ''); }
+function vPick(m, i) {
+  return '<div class="pick"><p class="ptit">¿Cuánto vas a donar?</p>' +
+    '<div class="step"><button data-act="qm" aria-label="Menos">−</button><input id="pq" inputmode="decimal" value="' + esc(fmt(num(pq))) + '" aria-label="Cantidad"><span>' + esc(m.unidad || '') + '</span><button data-act="qp" aria-label="Más">+</button></div>' +
+    '<p class="sub" style="margin:0">Faltan ' + esc(fmt(i.falta) + unit(m)) + '. Podés donar eso o menos.</p>' +
+    '<input id="pn" maxlength="60" placeholder="Tu nombre (opcional, se ve en la página)" aria-label="Tu nombre" value="' + esc(pn) + '">' +
+    (sendErr ? '<p class="err">' + esc(sendErr) + '</p>' : '') +
+    '<div class="pbtn"><button data-act="pclose">Cancelar</button>' +
+    (db ? '<button class="pri" data-act="pledge"' + (sending ? ' disabled' : '') + '>' + (sending ? 'Anotando…' : 'Anotar mi donación') + '</button>'
+        : '<a class="btn pri" id="pwa" href="' + esc(waLink(donMsg(m))) + '" target="_blank" rel="noopener">' + ic('chat', 18) + 'Avisar por WhatsApp</a>') +
+    '</div></div>';
+}
+function padMsg() {
+  const c = st.costo.precio || '';
+  const what = padOpt === 'una' ? 'pagar una cuota completa' + (c ? ' (' + c + ')' : '') : padOpt === 'media' ? 'pagar media cuota' : 'colaborar con ' + (padM.trim() || 'un monto');
+  return '¡Hola! Quiero apadrinar a alguien para el campamento: puedo ' + what + '.' + (padN.trim() ? ' Soy ' + padN.trim() + '.' : '');
+}
+function vPadPick() {
+  const opt = (k, t) => '<label class="opt"><input type="radio" name="padopt" value="' + k + '"' + (padOpt === k ? ' checked' : '') + '><span>' + esc(t) + '</span></label>';
+  return '<div class="pick"><p class="ptit">¿Cómo querés ayudar?</p>' +
+    opt('una', 'Una cuota completa' + (st.costo.precio ? ' (' + st.costo.precio + ')' : '')) + opt('media', 'Media cuota') + opt('otro', 'Otro monto') +
+    (padOpt === 'otro' ? '<input id="pm" maxlength="40" inputmode="decimal" placeholder="Monto, por ejemplo $10.000" aria-label="Monto" value="' + esc(padM) + '">' : '') +
+    '<input id="pnn" maxlength="60" placeholder="Tu nombre" aria-label="Tu nombre" value="' + esc(padN) + '">' +
+    (db ? '<input id="pc" maxlength="60" inputmode="tel" placeholder="Tu teléfono (opcional)" aria-label="Tu teléfono" value="' + esc(padC) + '">' : '') +
+    (sendErr ? '<p class="err">' + esc(sendErr) + '</p>' : '') +
+    '<div class="pbtn"><button data-act="padclose">Cancelar</button>' +
+    (db ? '<button class="pri" data-act="padsend"' + (sending ? ' disabled' : '') + '>' + (sending ? 'Enviando…' : 'Enviar') + '</button>'
+        : '<a class="btn pri" id="pwa" href="' + esc(waLink(padMsg())) + '" target="_blank" rel="noopener">' + ic('chat', 18) + 'Avisar por WhatsApp</a>') +
+    '</div><p class="sub" style="margin:0">Solo lo ven quienes organizan: nadie sabe quién apadrina a quién.</p></div>';
+}
+
+/* ---------- vistas ---------- */
+function vHero() {
+  const g = st.general;
+  return '<header class="hero"><div class="wrap">' +
+    (g.iglesia ? '<p class="igl">' + esc(g.iglesia) + '</p>' : '') +
+    '<div class="hgrid"><div>' +
+    '<p class="kick">' + esc(g.titulo) + '</p><h1>' + esc(g.lema) + '</h1>' +
+    (g.cita ? '<p class="cita">' + esc(g.cita) + '</p>' : '') +
+    '<div class="chips">' + (g.fechas ? '<span>' + ic('cal', 18) + esc(g.fechas) + '</span>' : '') + (g.lugar ? '<span>' + ic('pin', 18) + esc(g.lugar) + '</span>' : '') + '</div>' +
+    '<div class="ctas"><button class="pri" data-go="costos">Cómo inscribirme</button><button class="ghost" data-go="donaciones">Donar</button></div>' +
+    '</div>' + SVG + '</div></div></header>';
+}
+function vNav() { return '<nav class="nav" aria-label="Secciones"><div class="wrap scroll">' + NAV.map(n => '<button data-go="' + n[0] + '">' + n[1] + '</button>').join('') + '</div></nav>'; }
+function vLema() {
+  const g = st.general;
+  return '<blockquote class="verse"><p>“' + esc(g.versiculo) + '”</p><cite>' + esc([g.cita, g.version].filter(Boolean).join(' · ')) + '</cite></blockquote>' +
+    (g.proposito ? '<p class="lead">' + esc(g.proposito) + '</p>' : '') +
+    (st.acuerdos.length ? '<div class="acu">' + st.acuerdos.map((a, i) => '<div class="acu-i"><span class="bub">' + ic(['rings', 'kids', 'users'][i % 3], 22) + '</span><div><b>' + esc(a.t) + '</b><p>' + esc(a.x) + '</p></div></div>').join('') + '</div>' : '');
+}
+function vInfo() {
+  const m = safeUrl(st.general.mapa);
+  return '<div class="cards">' + st.info.map(it => '<div class="card row-ic">' + ic(it.i, 22) + '<div><b>' + esc(it.t) + '</b><p>' + esc(it.x) + '</p></div></div>').join('') + '</div>' +
+    (m ? '<a class="btn maps" href="' + esc(m) + '" target="_blank" rel="noopener">' + ic('pin', 18) + 'Abrir en Google Maps</a>' : '');
+}
+function vPrograma() {
+  const ds = st.programa;
+  if (day >= ds.length) day = 0;
+  const d = ds[day];
+  return (st.progNota ? '<p class="note">' + esc(st.progNota) + '</p>' : '') +
+    '<div class="tabs" role="tablist">' + ds.map((x, i) => '<button role="tab" aria-selected="' + (i === day) + '" data-day="' + i + '">' + esc(x.dia) + '</button>').join('') + '</div>' +
+    (d ? '<ol class="tl">' + d.items.map(it => '<li><span class="h">' + esc(it.h) + '</span><div><b>' + esc(it.q) + '</b>' + (it.a ? '<p>' + esc(it.a) + '</p>' : '') + '</div></li>').join('') + '</ol>' : '') +
+    (st.talleres.length ? '<h3>Talleres por edades</h3><div class="cards">' + st.talleres.map(t => '<div class="card"><b>' + esc(t.g) + '</b><p>' + esc(t.a) + '</p></div>').join('') + '</div>' : '');
+}
+function vCostos() {
+  const c = st.costo;
+  return '<div class="price"><p class="lbl">Cuota</p><p class="big">' + esc(c.precio) + '</p><p>' + esc(c.detalle) + '</p>' + (c.incluye ? '<p class="inc">' + esc(c.incluye) + '</p>' : '') + '</div>' +
+    (c.nota ? '<p class="lead">' + esc(c.nota) + '</p>' : '') +
+    '<ol class="steps">' + st.pasos.map((p, i) => '<li><span class="n">' + (i + 1) + '</span><div><b>' + esc(p.t) + '</b><p>' + esc(p.x) + '</p></div></li>').join('') + '</ol>' +
+    (c.limite ? '<p class="banner">' + esc(c.limite) + '</p>' : '') + vPago();
+}
+function vApadrinar() {
+  const a = st.apadrinar;
+  const can = db || waNum();
+  return '<p class="lead">' + esc(a.texto) + '</p>' + (a.frase ? '<p class="frase">' + esc(a.frase) + '</p>' : '') +
+    (padDone ? '<p class="ok">¡Gracias' + (padN.trim() ? ', ' + esc(padN.trim()) : '') + '! Recibimos tu ofrecimiento y te vamos a contactar para coordinar.</p>'
+      : can ? (padOpen ? vPadPick() : '<button class="pri" data-act="padopen">' + ic('users', 18) + 'Quiero apadrinar</button>') : '') +
+    vPago('Si vas a transferir');
+}
+function vDon() {
+  const ms = st.metas, inf = ms.map(minfo);
+  const nDone = inf.filter(i => i.done).length;
+  const avgR = ms.length ? inf.reduce((x, i) => x + i.pr, 0) / ms.length : 0;
+  const avgA = ms.length ? inf.reduce((x, i) => x + i.pa, 0) / ms.length : 0;
+  const order = ms.map((m, k) => k).sort((a, b) => (inf[a].done - inf[b].done) || a - b);
+  if (!ms.length) return '<p class="lead">' + esc(st.general.donMsg) + '</p><p class="note">Todavía no hay metas cargadas.</p>';
+  return '<p class="lead" style="margin:0 0 14px">' + esc(st.general.donMsg) + '</p>' +
+    '<div class="tot"><b>' + Math.round((avgR + avgA) * 100) + '%</b><span>' + nDone + ' de ' + ms.length + (ms.length === 1 ? ' cosa cubierta' : ' cosas cubiertas') + '</span>' +
+    bars({pr: avgR, pa: avgA}) + '<p class="leg"><span class="k1"></span>Llegó <span class="k2"></span>Anotado</p></div>' +
+    '<div class="metas">' + order.map(k => {
+      const m = ms[k], i = inf[k], ds = mdons(m);
+      const canPick = !i.done && (db || waNum());
+      return '<article class="meta' + (i.llego ? ' done' : '') + '"><div class="row"><h3>' + esc(m.nombre) + '</h3><span class="left">' + esc(leftText(m, i)) + '</span></div>' +
+        bars(i) + '<div class="row"><span class="sub">' + esc(progText(m, i)) + '</span>' +
+        (canPick && pick !== m.id ? '<button data-act="pick" data-id="' + esc(m.id) + '">Quiero donar</button>' : '') + '</div>' +
+        (thanks === m.id ? '<p class="ok">¡Gracias! Quedó anotado. Cuando llegue, lo confirmamos en la lista.' + (waNum() ? ' ' + waBtn(donMsg(m), 'Avisar también por WhatsApp', 'small') : '') + '</p>' : '') +
+        (canPick && pick === m.id ? vPick(m, i) : '') +
+        (ds.length ? '<details class="quien"><summary>Quién donó (' + ds.length + ')</summary><ul>' + ds.map(d => '<li>' + esc(fmt(num(d.cantidad)) + unit(m)) + ' · ' + esc(d.nombre || 'Anónimo') + (d.estado === 'recibido' ? ' · llegó' : ' · anotado') + '</li>').join('') + '</ul></details>' : '') +
+        '</article>';
+    }).join('') + '</div>' + vPago('¿Preferís donar dinero? Datos para transferir');
+}
+function vLlevar() {
+  return '<ul class="checks">' + st.llevar.map(x => '<li>' + ic('check', 18) + '<span>' + esc(x) + '</span></li>').join('') + '</ul>' +
+    (st.tener.length ? '<h3>Para tener en cuenta</h3><ul class="notes">' + st.tener.map(x => '<li>' + ic('info', 18) + '<span>' + esc(x) + '</span></li>').join('') + '</ul>' : '');
+}
+function vEquipo() { return '<div class="cards">' + st.equipo.map(e => '<div class="card"><p class="lbl">' + esc(e.rol) + '</p><b>' + esc(e.nombres) + '</b></div>').join('') + '</div>'; }
+function vFaq() { return st.faq.map(f => '<details class="faq"><summary>' + esc(f.p) + '</summary><p>' + esc(f.r) + '</p></details>').join(''); }
+function vContacto() {
+  const g = st.general;
+  return '<section id="contacto" class="contact"><div class="wrap"><h2>¿Dudas? Escribinos</h2><p>' + esc(st.contacto.texto) + '</p>' +
+    waBtn('¡Hola! Quiero consultar por el campamento.', 'Escribir por WhatsApp') +
+    '<p class="flema">' + esc(g.lema) + (g.cita ? ' · ' + esc(g.cita) : '') + '</p>' +
+    (st.actualizado ? '<p class="upd">Actualizado el ' + esc(dmy(st.actualizado)) + '</p>' : '') +
+    (auth ? (user ? '<p class="acc">' + esc(user.email) + ' · <button class="lnk" data-act="logout">Salir</button></p>'
+      : '<p class="acc"><button class="lnk" data-act="login">Acceso organizadores</button></p>') : '') +
+    '</div></section>';
+}
+
+/* ---------- edición ---------- */
+function inp(p, label, o) { o = o || {}; const v = getP(p); return '<label>' + esc(label) + '<input data-p="' + p + '"' + (o.n ? ' data-n="1" inputmode="decimal"' : '') + (o.ph ? ' placeholder="' + esc(o.ph) + '"' : '') + ' value="' + esc(v ?? '') + '"></label>'; }
+function area(p, label) { return '<label>' + esc(label) + '<textarea data-p="' + p + '">' + esc(getP(p) ?? '') + '</textarea></label>'; }
+function ctr(p) { return '<span class="ctr"><button data-act="up" data-p="' + p + '" aria-label="Subir">' + ic('up', 18) + '</button><button data-act="down" data-p="' + p + '" aria-label="Bajar">' + ic('down', 18) + '</button><button data-act="del" data-p="' + p + '" aria-label="Quitar">' + ic('x', 18) + '</button></span>'; }
+function addb(p, t, label) { return '<button class="addb" data-act="add" data-p="' + p + '" data-t="' + t + '">' + ic('plus', 18) + esc(label) + '</button>'; }
+function eitem(p, inner, cls) { return '<div class="eitem"><div class="eflds ' + (cls || '') + '">' + inner + '</div>' + ctr(p) + '</div>'; }
+function box(inner) { return '<div class="ebox">' + inner + '</div>'; }
+function sel(p, label) {
+  const v = getP(p);
+  return '<label>' + esc(label) + '<select data-p="' + p + '">' + Object.keys(ICN).map(k => '<option value="' + k + '"' + (k === v ? ' selected' : '') + '>' + ICN[k] + '</option>').join('') + '</select></label>';
+}
+function ePortada() {
+  return box(inp('general.iglesia', 'Iglesia') + inp('general.titulo', 'Título chico (arriba del lema)') + inp('general.lema', 'Lema') + inp('general.cita', 'Cita bíblica') +
+    inp('general.fechas', 'Fechas (se ven en la portada)') + inp('general.lugar', 'Lugar (se ve en la portada)') +
+    inp('general.whatsapp', 'WhatsApp de contacto: 549 + área sin 0 + número sin 15 (ej. 5491158064536)', {ph: 'Vacío = sin botones de WhatsApp'}));
+}
+function eEditores() {
+  if (role !== 'admin') return '';
+  return '<section class="sec"><div class="wrap"><h2>Editores</h2>' + box('<p class="sub" style="margin:0">Estas personas pueden entrar con su mail y editar la página. Los cambios en esta lista se guardan al instante.</p>' +
+    (editores.length ? '<ul class="dlist">' + editores.map(e => '<li><span>' + esc(e) + '</span><button data-act="edrm" data-v="' + esc(e) + '">Quitar</button></li>').join('') + '</ul>' : '<p class="sub" style="margin:0">Todavía no agregaste a nadie.</p>') +
+    '<div class="don" style="grid-template-columns:minmax(0,1fr) auto"><input id="newed" type="email" placeholder="mail@gmail.com" aria-label="Mail del nuevo editor"><button class="pri" data-act="edadd">Agregar</button></div>') + '</div></section>';
+}
+function eLema() {
+  return box(area('general.versiculo', 'Versículo') + inp('general.version', 'Versión de la Biblia') + area('general.proposito', 'Propósito del campamento')) +
+    box('<b>Ponernos de acuerdo…</b>' + st.acuerdos.map((a, i) => eitem('acuerdos.' + i, inp('acuerdos.' + i + '.t', 'Título') + inp('acuerdos.' + i + '.x', 'Texto'), 'c2')).join('') + addb('acuerdos', 'acuerdo', 'Agregar'));
+}
+function eInfo() {
+  return box(st.info.map((it, i) => eitem('info.' + i, sel('info.' + i + '.i', 'Ícono') + inp('info.' + i + '.t', 'Título') + area('info.' + i + '.x', 'Texto'))).join('') +
+    addb('info', 'info', 'Agregar dato') + inp('general.mapa', 'Link de Google Maps (empieza con https://)'));
+}
+function ePrograma() {
+  return box(inp('progNota', 'Nota arriba del programa')) +
+    st.programa.map((d, i) => box(eitem('programa.' + i, inp('programa.' + i + '.dia', 'Día')) +
+      d.items.map((it, j) => { const p = 'programa.' + i + '.items.' + j; return eitem(p, inp(p + '.h', 'Hora') + inp(p + '.q', 'Actividad') + inp(p + '.a', 'A cargo / detalle'), 'c3'); }).join('') +
+      addb('programa.' + i + '.items', 'item', 'Agregar actividad'))).join('') +
+    box(addb('programa', 'dia', 'Agregar día')) +
+    box('<b>Talleres por edades</b>' + st.talleres.map((t, i) => eitem('talleres.' + i, inp('talleres.' + i + '.g', 'Grupo') + inp('talleres.' + i + '.a', 'A cargo'), 'c2')).join('') + addb('talleres', 'taller', 'Agregar taller'));
+}
+function eCostos() {
+  return box(inp('costo.precio', 'Precio') + area('costo.detalle', 'Detalle del precio') + inp('costo.incluye', 'Qué incluye') + area('costo.nota', 'Nota') + inp('costo.limite', 'Fecha límite')) +
+    box('<b>Datos para transferir</b><p class="sub" style="margin:0">Se muestran en Inscripción, Apadrinar y Donaciones, con botón de copiar. Si los dejás vacíos, no aparecen.</p>' + inp('pago.alias', 'Alias') + inp('pago.cbu', 'CBU o CVU') + inp('pago.titular', 'A nombre de') + inp('pago.nota', 'Nota')) +
+    box('<b>Pasos para inscribirse</b>' + st.pasos.map((p, i) => eitem('pasos.' + i, inp('pasos.' + i + '.t', 'Paso') + area('pasos.' + i + '.x', 'Explicación'))).join('') + addb('pasos', 'paso', 'Agregar paso'));
+}
+function eApadrinar() {
+  return box(area('apadrinar.texto', 'Texto') + inp('apadrinar.frase', 'Frase destacada')) +
+    box('<b>Ofrecimientos recibidos</b><p class="sub" style="margin:0">Solo los ven quienes organizan. Se actualizan solos.</p>' +
+      (apads.length ? '<ul class="dlist">' + apads.map(a => '<li><span><b>' + esc(a.nombre) + '</b> · ' + esc(OPC[a.opcion] || a.opcion) + (a.monto ? ' (' + esc(a.monto) + ')' : '') + (a.contacto ? ' · ' + esc(a.contacto) : '') + (a.fecha ? ' · ' + esc(fdate(a.fecha)) : '') + '</span><button data-act="apdel" data-id="' + esc(a.id) + '">Quitar</button></li>').join('') + '</ul>' : '<p class="sub" style="margin:0">Todavía no hay ofrecimientos.</p>'));
+}
+function eDon() {
+  return box(area('general.donMsg', 'Mensaje arriba de la lista') + '<p class="sub" style="margin:0">Las donaciones (anotar, marcar que llegó o quitar) se guardan al instante. Las metas se guardan con “Guardar y publicar”.</p>') +
+    st.metas.map((m, i) => {
+      const p = 'metas.' + i, mi = minfo(m), ds = mdons(m);
+      return box(eitem(p, inp(p + '.nombre', 'Qué se necesita') + inp(p + '.meta', 'Meta', {n: 1}) + inp(p + '.unidad', 'Unidad', {ph: 'kg, l, paquetes'}), 'c3') +
+        '<p class="sub" style="margin:0">' + esc(progText(m, mi) + ' · ' + leftText(m, mi)) + '</p>' +
+        '<div class="don"><input class="dq" inputmode="decimal" placeholder="Cantidad que llegó" aria-label="Cantidad que llegó"><input class="dw" maxlength="60" placeholder="Quién (opcional)" aria-label="Quién donó"><button class="pri" data-act="donrec" data-id="' + esc(m.id) + '">Sumar</button></div>' +
+        (ds.length ? '<ul class="dlist">' + ds.map(d => '<li><span>' + esc(fmt(num(d.cantidad)) + unit(m)) + ' · ' + esc(d.nombre || 'Anónimo') + (d.fecha ? ' · ' + esc(fdate(d.fecha)) : '') + ' · <b>' + (d.estado === 'recibido' ? 'llegó' : 'anotado') + '</b></span><span class="dbt">' +
+          (d.estado !== 'recibido' ? '<button data-act="donok" data-id="' + esc(d.id) + '">Llegó</button>' : '') + '<button data-act="dondel" data-id="' + esc(d.id) + '">Quitar</button></span></li>').join('') + '</ul>' : ''));
+    }).join('') +
+    box('<b>Agregar algo que se necesita</b><div class="eflds c3"><label>Qué<input id="nn" placeholder="Fideos"></label><label>Meta<input id="nm" inputmode="decimal" placeholder="15"></label><label>Unidad<input id="nu" placeholder="paquetes"></label></div><button class="pri addb" data-act="addmeta">Agregar</button>');
+}
+function strList(k, label, addLabel) { return box('<b>' + esc(label) + '</b>' + st[k].map((x, i) => eitem(k + '.' + i, inp(k + '.' + i, 'Ítem'))).join('') + addb(k, 'str', addLabel)); }
+function eLlevar() { return strList('llevar', 'Qué llevar', 'Agregar elemento') + strList('tener', 'Para tener en cuenta', 'Agregar aviso'); }
+function eEquipo() { return box(st.equipo.map((e, i) => eitem('equipo.' + i, inp('equipo.' + i + '.rol', 'Rol') + inp('equipo.' + i + '.nombres', 'Nombres'), 'c2')).join('') + addb('equipo', 'rol', 'Agregar rol')); }
+function eFaq() { return box(st.faq.map((f, i) => eitem('faq.' + i, inp('faq.' + i + '.p', 'Pregunta') + area('faq.' + i + '.r', 'Respuesta'))).join('') + addb('faq', 'faq', 'Agregar pregunta')); }
+function eContacto() { return box(area('contacto.texto', 'Texto de contacto') + inp('general.whatsapp', 'WhatsApp de contacto: 549 + área sin 0 + número sin 15')); }
+
+/* ---------- ingreso ---------- */
+function vLogin() {
+  if (!login) return '';
+  let body;
+  if (login === 'sent') body = '<p>Te mandamos un link a <b>' + esc(loginEmail) + '</b>. Abrilo desde <b>este mismo celular o computadora</b> para entrar. Si no lo ves, revisá la carpeta de spam.</p><button data-act="lclose">Listo</button>';
+  else if (login === 'confirm') body = '<p>Para terminar de entrar, confirmá tu mail:</p><input id="lmail" type="email" placeholder="tu@mail.com" value="' + esc(loginEmail) + '" aria-label="Tu mail">' + (loginMsg ? '<p class="err">' + esc(loginMsg) + '</p>' : '') + '<div class="pbtn"><button data-act="lclose">Cancelar</button><button class="pri" data-act="lconfirm">Entrar</button></div>';
+  else body = '<p>Si sos parte de la organización, poné tu mail y te mandamos un link para entrar. No hace falta contraseña.</p><input id="lmail" type="email" placeholder="tu@mail.com" value="' + esc(loginEmail) + '" aria-label="Tu mail">' + (loginMsg ? '<p class="err">' + esc(loginMsg) + '</p>' : '') + '<div class="pbtn"><button data-act="lclose">Cancelar</button><button class="pri" data-act="lsend"' + (busy ? ' disabled' : '') + '>' + ic('mail', 18) + 'Enviarme el link</button></div>';
+  return '<div class="ovl" role="dialog" aria-modal="true" aria-label="Acceso organizadores"><div class="dlg"><h2>Acceso organizadores</h2>' + body + '</div></div>';
+}
+
+const SECS = [
+  ['lema', 'El lema', vLema, eLema, ''],
+  ['info', 'Cuándo y dónde', vInfo, eInfo, 'alt'],
+  ['programa', 'Programa', vPrograma, ePrograma, ''],
+  ['costos', 'Inscripción y costos', vCostos, eCostos, 'alt'],
+  ['apadrinar', 'Apadriná a un hermano', vApadrinar, eApadrinar, 'soft'],
+  ['donaciones', 'Donaciones', vDon, eDon, ''],
+  ['llevar', 'Qué llevar', vLlevar, eLlevar, 'alt'],
+  ['equipo', 'Quiénes organizan', vEquipo, eEquipo, ''],
+  ['preguntas', 'Preguntas frecuentes', vFaq, eFaq, 'alt']
+];
+
+function render() {
+  pending = false;
+  const ed = edit && isEd();
+  let h = '';
+  if (user && !isEd() && role !== 'checking') h += '<div class="ebar"><div class="wrap">Entraste como ' + esc(user.email) + ', pero todavía no estás habilitado para editar. Pedile al administrador que te agregue. <button class="lnk" data-act="logout">Salir</button></div></div>';
+  h += vHero() + vNav();
+  if (ed) {
+    h += '<div class="ebar"><div class="wrap">Modo edición: los textos se publican cuando tocás “Guardar y publicar”.' + (seeded ? ' <b>El contenido todavía no está guardado en la base: tocá “Guardar y publicar” para publicarlo.</b>' : '') + '</div></div>' +
+      '<section class="sec"><div class="wrap"><h2>Portada</h2>' + ePortada() + '</div></section>' + eEditores();
+  }
+  h += SECS.map(s => '<section id="' + s[0] + '" class="sec ' + s[4] + '"><div class="wrap"><h2>' + esc(s[1]) + '</h2>' + (ed ? s[3]() : s[2]()) + '</div></section>').join('');
+  h += ed ? '<section id="contacto" class="sec alt" style="padding-bottom:120px"><div class="wrap"><h2>Contacto</h2>' + eContacto() + '</div></section>' : vContacto();
+  h += '<div class="save' + (dirty && isEd() ? ' on' : '') + '" id="savebar"><div class="wrap"><span id="smsg">' + esc(toast || 'Tenés cambios sin guardar') + '</span><span style="display:flex;gap:8px;flex-wrap:wrap"><button data-act="discard">Descartar</button><button class="pri" data-act="save" id="sbtn"' + (busy ? ' disabled' : '') + '>Guardar y publicar</button></span></div></div>';
+  if (isEd()) h += '<button class="fab" data-act="toggle">' + ic(edit ? 'eye' : 'pencil', 18) + (edit ? 'Ver como visitante' : 'Editar página') + '</button>';
+  h += vLogin();
+  if (noteMsg) h += '<div class="notet" role="status">' + esc(noteMsg) + '</div>';
+  app.innerHTML = h;
+}
+function soon() {
+  const a = document.activeElement;
+  if (a && app.contains(a) && a.matches('input,textarea,select')) { pending = true; return; }
+  render();
+}
+app.addEventListener('focusout', () => { setTimeout(() => { if (pending) soon(); }, 0); });
+function markDirty() { dirty = true; toast = ''; const b = document.getElementById('savebar'); if (b && isEd()) b.classList.add('on'); const m = document.getElementById('smsg'); if (m) m.textContent = 'Tenés cambios sin guardar'; }
+
+/* ---------- Firebase ---------- */
+function fbErr(e) {
+  const c = String((e && (e.code || e.message)) || e);
+  if (/permission/i.test(c)) return 'No tenés permiso para hacer esto.';
+  if (/network|unavailable|offline/i.test(c)) return 'No hay conexión. Probá de nuevo en un momento.';
+  if (/invalid-email/i.test(c)) return 'Ese mail no parece válido.';
+  if (/invalid-action-code|expired/i.test(c)) return 'El link ya se usó o venció. Pedí uno nuevo.';
+  return 'Algo falló (' + c + '). Probá de nuevo.';
+}
+function docs(snap) { return snap.docs.map(d => { const x = d.data(); return Object.assign({}, x, {id: d.id, fecha: x.fecha && x.fecha.toDate ? x.fecha.toDate() : null}); }); }
+async function checkRole(u) {
+  if (!u) { role = 'none'; return; }
+  const mail = String(u.email || '').toLowerCase();
+  if (mail === ADMIN) { role = 'admin'; return; }
+  role = 'checking';
+  try {
+    const d = await db.doc('config/editores').get();
+    const list = (d.exists && Array.isArray(d.data().emails)) ? d.data().emails : [];
+    role = list.includes(mail) ? 'editor' : 'none';
+  } catch (e) { role = 'none'; }
+}
+function subPrivate() {
+  if (unsubApad) { unsubApad(); unsubApad = null; }
+  if (unsubEd) { unsubEd(); unsubEd = null; }
+  apads = []; editores = [];
+  if (isEd()) unsubApad = db.collection('apadrinamientos').orderBy('fecha', 'desc').onSnapshot(s => { apads = docs(s); soon(); }, () => {});
+  if (role === 'admin') unsubEd = db.doc('config/editores').onSnapshot(d => { editores = (d.exists && Array.isArray(d.data().emails)) ? d.data().emails.slice() : []; soon(); }, () => {});
+}
+function initFirebase() {
+  if (!CONFIG || !window.firebase) return;
+  try {
+    firebase.initializeApp(CONFIG);
+    auth = firebase.auth(); db = firebase.firestore(); FV = firebase.firestore.FieldValue;
+  } catch (e) { auth = null; db = null; return; }
+  db.doc('sitio/contenido').onSnapshot(d => {
+    loaded = true;
+    if (d.exists) { saved = normalize(d.data()); seeded = false; } else { saved = clone(DEFAULT); seeded = true; }
+    if (!dirty) { st = clone(saved); baseV = saved.v || 0; }
+    soon();
+  }, () => {});
+  db.collection('donaciones').onSnapshot(s => { dons = docs(s).sort((a, b) => (a.fecha || 0) - (b.fecha || 0)); soon(); }, () => {});
+  auth.onAuthStateChanged(async u => {
+    user = u; await checkRole(u);
+    if (!isEd()) { edit = false; }
+    subPrivate(); render();
+  });
+  if (auth.isSignInWithEmailLink(location.href)) {
+    const m = load('emailForSignIn');
+    if (m) finishLogin(m); else { login = 'confirm'; render(); }
+  }
+}
+async function finishLogin(mail) {
+  try {
+    await auth.signInWithEmailLink(mail, location.href);
+    store('emailForSignIn', null); login = null; loginMsg = '';
+    history.replaceState(null, '', location.pathname);
+  } catch (e) { login = 'confirm'; loginMsg = fbErr(e); }
+  render();
+}
+async function save() {
+  if (!db || !isEd() || busy) return;
+  busy = true; toast = 'Guardando…'; render();
+  const ref = db.doc('sitio/contenido');
+  const next = clone(st); next.actualizado = today();
+  try {
+    await db.runTransaction(async t => {
+      const d = await t.get(ref);
+      const cur = d.exists ? (d.data().v || 0) : 0;
+      if (cur !== baseV) throw new Error('conflict');
+      next.v = cur + 1;
+      t.set(ref, next);
+    });
+    dirty = false; seeded = false; baseV = next.v; saved = clone(next); st = clone(next); toast = '';
+  } catch (e) {
+    toast = String(e && e.message) === 'conflict' ? 'Otra persona guardó cambios mientras editabas. Tocá Descartar para ver su versión y volvé a hacer tu cambio.' : fbErr(e);
+  }
+  busy = false; render();
+}
+
+/* ---------- eventos ---------- */
+app.addEventListener('input', e => {
+  const t = e.target;
+  if (t.id === 'pq' || t.id === 'pn') {
+    if (t.id === 'pq') pq = num(t.value); else pn = t.value;
+    const a = document.getElementById('pwa'), m = pick && find(pick);
+    if (a && m) a.href = waLink(donMsg(m));
+    return;
+  }
+  if (t.id === 'pm' || t.id === 'pnn' || t.id === 'pc') {
+    if (t.id === 'pm') padM = t.value; else if (t.id === 'pnn') padN = t.value; else padC = t.value;
+    const a = document.getElementById('pwa'); if (a) a.href = waLink(padMsg());
+    return;
+  }
+  if (t.id === 'lmail') { loginEmail = t.value.trim(); return; }
+  if (t.name === 'padopt') { padOpt = t.value; render(); return; }
+  const p = t.dataset && t.dataset.p;
+  if (!p || !isEd()) return;
+  setP(p, t.dataset.n ? num(t.value) : t.value);
+  markDirty();
+});
+
+app.addEventListener('click', async e => {
+  const go = e.target.closest('[data-go]');
+  if (go) {
+    const el = document.getElementById(go.dataset.go);
+    if (el) el.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+    return;
+  }
+  const dt = e.target.closest('[data-day]');
+  if (dt) { day = +dt.dataset.day; render(); return; }
+  const b = e.target.closest('[data-act]');
+  if (!b) return;
+  const act = b.dataset.act, p = b.dataset.p;
+
+  /* visitantes */
+  if (act === 'pick') { const m = find(b.dataset.id); if (!m) return; pick = m.id; thanks = null; sendErr = ''; pq = Math.max(0, minfo(m).falta); render(); return; }
+  if (act === 'pclose') { pick = null; sendErr = ''; render(); return; }
+  if (act === 'qm' || act === 'qp') {
+    const m = find(pick); if (!m) return;
+    const f = minfo(m).falta;
+    pq = f < 1 ? f : Math.max(1, Math.min(f, Math.round((num(pq) + (act === 'qp' ? 1 : -1)) * 100) / 100));
+    render(); return;
+  }
+  if (act === 'pledge') {
+    const m = find(pick); if (!m || sending) return;
+    const f = minfo(m).falta, q = Math.min(num(pq), f);
+    if (q <= 0) { sendErr = 'Elegí una cantidad.'; render(); return; }
+    sending = true; sendErr = ''; render();
+    try {
+      await db.collection('donaciones').add({metaId: m.id, cantidad: q, nombre: pn.trim().slice(0, 60), estado: 'anotado', fecha: FV.serverTimestamp()});
+      thanks = m.id; pick = null; pq = q;
+    } catch (err) { sendErr = fbErr(err); }
+    sending = false; render(); return;
+  }
+  if (act === 'padopen') { padOpen = true; sendErr = ''; render(); return; }
+  if (act === 'padclose') { padOpen = false; sendErr = ''; render(); return; }
+  if (act === 'padsend') {
+    if (sending) return;
+    if (!padN.trim()) { sendErr = 'Poné tu nombre así sabemos a quién contactar.'; render(); return; }
+    if (padOpt === 'otro' && !padM.trim()) { sendErr = 'Poné el monto que querés aportar.'; render(); return; }
+    sending = true; sendErr = ''; render();
+    try {
+      await db.collection('apadrinamientos').add({opcion: padOpt, monto: padOpt === 'otro' ? padM.trim().slice(0, 40) : (padOpt === 'una' ? String(st.costo.precio || '').slice(0, 40) : ''), nombre: padN.trim().slice(0, 60), contacto: padC.trim().slice(0, 60), fecha: FV.serverTimestamp()});
+      padDone = true; padOpen = false;
+    } catch (err) { sendErr = fbErr(err); }
+    sending = false; render(); return;
+  }
+  if (act === 'copy') {
+    const v = b.dataset.v;
+    const done = t => { b.textContent = t; setTimeout(() => { b.textContent = 'Copiar'; }, 2000); };
+    try { navigator.clipboard.writeText(v).then(() => done('¡Copiado!'), () => done('Mantené apretado para copiar')); } catch (err) { done('Mantené apretado para copiar'); }
+    return;
+  }
+
+  /* ingreso */
+  if (act === 'login') { login = 'form'; loginMsg = ''; render(); const i = document.getElementById('lmail'); if (i) i.focus(); return; }
+  if (act === 'lclose') { login = null; loginMsg = ''; render(); return; }
+  if (act === 'lsend') {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(loginEmail)) { loginMsg = 'Escribí un mail válido.'; render(); return; }
+    busy = true; render();
+    try {
+      await auth.sendSignInLinkToEmail(loginEmail, {url: location.origin + location.pathname, handleCodeInApp: true});
+      store('emailForSignIn', loginEmail); login = 'sent'; loginMsg = '';
+    } catch (err) { loginMsg = fbErr(err); }
+    busy = false; render(); return;
+  }
+  if (act === 'lconfirm') { if (!loginEmail) { loginMsg = 'Escribí tu mail.'; render(); return; } finishLogin(loginEmail); return; }
+  if (act === 'logout') { if (auth) await auth.signOut(); edit = false; render(); return; }
+
+  /* edición */
+  if (!isEd()) return;
+  if (act === 'toggle') { edit = !edit; pick = null; padOpen = false; if (edit && seeded) dirty = true; render(); return; }
+  if (act === 'save') { save(); return; }
+  if (act === 'discard') { st = clone(saved); baseV = saved.v || 0; dirty = false; toast = ''; render(); return; }
+  if (act === 'add') { getP(p).push(clone(TPL[b.dataset.t])); markDirty(); render(); return; }
+  if (act === 'del' || act === 'up' || act === 'down') {
+    const ks = p.split('.'), i = +ks.pop(), arr = getP(ks.join('.'));
+    if (act === 'del') arr.splice(i, 1);
+    else { const j = act === 'up' ? i - 1 : i + 1; if (j < 0 || j >= arr.length) return; const t = arr[i]; arr[i] = arr[j]; arr[j] = t; }
+    markDirty(); render(); return;
+  }
+  if (act === 'addmeta') {
+    const nn = document.getElementById('nn'), name = nn.value.trim();
+    if (!name) { nn.focus(); return; }
+    st.metas.push({id: uid(), nombre: name, meta: num(document.getElementById('nm').value), unidad: document.getElementById('nu').value.trim()});
+    markDirty(); render(); return;
+  }
+  try {
+    if (act === 'donrec') {
+      const bx = b.closest('.don'), q = num(bx.querySelector('.dq').value);
+      if (q <= 0) { bx.querySelector('.dq').focus(); return; }
+      await db.collection('donaciones').add({metaId: b.dataset.id, cantidad: q, nombre: bx.querySelector('.dw').value.trim().slice(0, 60), estado: 'recibido', fecha: FV.serverTimestamp()});
+      return;
+    }
+    if (act === 'donok') { await db.collection('donaciones').doc(b.dataset.id).update({estado: 'recibido'}); return; }
+    if (act === 'dondel') { await db.collection('donaciones').doc(b.dataset.id).delete(); return; }
+    if (act === 'apdel') { await db.collection('apadrinamientos').doc(b.dataset.id).delete(); return; }
+    if (act === 'edadd' && role === 'admin') {
+      const i = document.getElementById('newed'), m = i.value.trim().toLowerCase();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m)) { i.focus(); return; }
+      if (!editores.includes(m)) await db.doc('config/editores').set({emails: editores.concat([m])});
+      return;
+    }
+    if (act === 'edrm' && role === 'admin') { await db.doc('config/editores').set({emails: editores.filter(x => x !== b.dataset.v)}); return; }
+  } catch (err) { note(fbErr(err)); }
+});
+
+render();
+initFirebase();
+}
+</script>
+</body>
+</html>
