@@ -324,7 +324,7 @@ function vHero() {
     '<h1 class="sr">' + esc((g.titulo ? g.titulo + ': ' : '') + (g.lema || '')) + '</h1>' +
     (g.cita ? '<p class="cita">' + esc(g.cita) + '</p>' : '') +
     '<div class="chips">' + (g.fechas ? '<span>' + ic('cal', 18) + esc(g.fechas) + '</span>' : '') + (g.lugar ? '<span>' + ic('pin', 18) + esc(g.lugar) + '</span>' : '') + '</div>' +
-    '<div class="ctas"><button class="pri" data-go="costos">Cómo inscribirme</button><button data-go="donaciones">Donar</button></div>' +
+    '<div class="ctas"><button class="pri" data-go="costos">Cómo inscribirme</button><button data-go="donaciones">Donar</button><button data-go="contacto">' + ic('chat', 18) + 'Contactos</button></div>' +
     '</div></header>';
 }
 function vNav() { return '<nav class="nav" aria-label="Secciones"><div class="wrap scroll">' + NAV.map(n => '<button data-go="' + n[0] + '">' + n[1] + '</button>').join('') + '</div></nav>'; }
